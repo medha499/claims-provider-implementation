@@ -1,3 +1,5 @@
+[ BigQuery ] [ Looker Studio ] [ GCP ] [ Render ] [ SQL ]
+
 # Claims & Provider Analytics Platform
 
 An end-to-end analytics platform built on Google Cloud that delivers insights into healthcare claims performance and provider network coverage.  

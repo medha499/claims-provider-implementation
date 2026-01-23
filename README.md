@@ -1,4 +1,10 @@
-[ BigQuery ] [ Looker Studio ] [ GCP ] [ Render ] [ SQL ]
+[![Google Cloud](https://img.shields.io/badge/Google%20Cloud-5F9EEB?style=for-the-badge&logo=googlecloud&logoColor=white)](https://cloud.google.com)
+[![BigQuery](https://img.shields.io/badge/BigQuery-1A73E8?style=for-the-badge&logo=googlecloud&logoColor=white)](https://cloud.google.com/bigquery)
+[![Looker Studio](https://img.shields.io/badge/Looker%20Studio-34A853?style=for-the-badge&logo=looker&logoColor=white)](https://lookerstudio.google.com)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org)
+[![SQL](https://img.shields.io/badge/SQL-6C757D?style=for-the-badge&logo=postgresql&logoColor=white)](https://en.wikipedia.org/wiki/SQL)
+[![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)](https://render.com)
+
 
 # Claims & Provider Analytics Platform
 
